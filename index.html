@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insane SMP | Player Reports</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">IS</div>
+      <div>
+        <h1>INSANE SMP</h1>
+        <p>Player Report System</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">STAFF REPORTS</span>
+      <h2>Report a Player</h2>
+      <p>Submit clear information and evidence so the Insane SMP staff team can review your report.</p>
+    </section>
+
+    <form id="reportForm" class="card">
+      <div class="grid">
+        <div class="field">
+          <label for="reporter">Your Minecraft Username</label>
+          <input id="reporter" name="reporter" type="text" placeholder="e.g. Steve123" maxlength="32" required>
+        </div>
+
+        <div class="field">
+          <label for="reported">Reported Player</label>
+          <input id="reported" name="reported" type="text" placeholder="e.g. Player456" maxlength="32" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="reason">Report Reason</label>
+        <select id="reason" name="reason" required>
+          <option value="">Select a reason</option>
+          <option>Cheating / Hacking</option>
+          <option>Exploiting</option>
+          <option>Harassment</option>
+          <option>Griefing</option>
+          <option>Scamming</option>
+          <option>Inappropriate Behaviour</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="video">Evidence Video</label>
+        <input id="video" name="video" type="file" accept="video/*" required>
+        <small>Video upload will be connected to cloud storage in the next stage.</small>
+      </div>
+
+      <div class="field">
+        <label for="details">What happened?</label>
+        <textarea id="details" name="details" placeholder="Explain what happened, when it happened, and any useful details." maxlength="3000" required></textarea>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" id="confirm" required>
+        <span>I confirm that the information and evidence in this report are truthful.</span>
+      </label>
+
+      <button type="submit">SUBMIT REPORT</button>
+
+      <div id="message" class="message" hidden></div>
+    </form>
+
+    <section class="notice">
+      <strong>Important:</strong> Do not submit fake or misleading reports. Your report will be reviewed by the Insane SMP staff team.
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Insane SMP • Player Report System</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
